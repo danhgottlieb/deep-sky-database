@@ -28,7 +28,7 @@ EXPECTED_MENU_PATHS = {
     "src/ootw/index.html",
     "src/reports/index.html",
     "src/resources/index.html",
-    *(f"src/ootw/ootw-{number:02}.html" for number in range(1, 77)),
+    *(f"src/ootw/ootw-{number:02}.html" for number in range(1, 78)),
 }
 PUBLICATION_HEADINGS = {
     "src/articles/index.html": (

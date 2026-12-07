@@ -1,6 +1,6 @@
 {
-  "totalRecords": 25123,
-  "totalObservations": 33905,
+  "totalRecords": 25124,
+  "totalObservations": 33906,
   "constellations": [
     "And",
     "Ant",
@@ -99,7 +99,7 @@
     "PN": 819,
     "Dup": 461,
     "EN": 385,
-    "LMC-OC": 382,
+    "LMC-OC": 383,
     "***": 343,
     "GXPair": 245,
     "*": 197,
@@ -325,7 +325,7 @@
     "SMC-*": 1
   },
   "catalogs": {
-    "Other": 12186,
+    "Other": 12187,
     "NGC": 8273,
     "IC": 2828,
     "UGC": 1836

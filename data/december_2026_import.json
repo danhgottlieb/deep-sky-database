@@ -2061,12 +2061,7 @@
       "Other": "Ced 165c = PP 87 = ESO 396-15 = Bernes 160 = R CrB nebula"
     }
   ],
-  "deferredVisualUpdates": [
-    {
-      "Name": "S-L 71",
-      "Visual Description": "25\" (11/8/26 - OzSky): at 244x; faint, round, 25\" diameter. Situated 50\" NE of a mag 12.5 star. S-L 70 lies 3' N."
-    }
-  ],
+  "deferredVisualUpdates": [],
   "primaryRenames": [
     {
       "oldName": "Lyngå 7",
@@ -2150,7 +2145,8 @@
       "IC 5241",
       "UGC 12303",
       "UGC 12558",
-      "UGC 12687"
+      "UGC 12687",
+      "S-L 71"
     ],
     "merged": [
       "LMC-N4D"
@@ -2173,9 +2169,7 @@
     "visualUpdateCount": 152,
     "visualObservationDelta": 122,
     "otherUpdateCount": 18,
-    "deferredVisualUpdates": [
-      "S-L 71"
-    ],
+    "deferredVisualUpdates": [],
     "nightVisionAdded": [
       "EGB 1",
       "Simeis 1",
@@ -2187,8 +2181,8 @@
       "totalRecords": 25077,
       "totalObservations": 33733
     },
-    "totalRecords": 25123,
-    "totalObservations": 33905,
+    "totalRecords": 25124,
+    "totalObservations": 33906,
     "touchedNames": [
       "2MFGC 459",
       "ACO S636",
@@ -2508,5 +2502,26 @@
       "[H86] 97",
       "[H88] 266"
     ]
-  }
+  },
+  "supplementalObjects": [
+    {
+      "Name": "S-L 71",
+      "Other": "KMHK 194",
+      "Type": "LMC-OC",
+      "Nickname": "",
+      "Class": "",
+      "RA2000": "04 52 55",
+      "Dec2000": "-67 26 58",
+      "Size": "0.5'",
+      "PA": "",
+      "VMag": "14.3",
+      "BMag": "",
+      "SB": "",
+      "Con": "Dor",
+      "NGC Description": "",
+      "Discovery Date": "",
+      "Historical": "Ages & luminosities of young SMC/LMC star clusters (Glatt+, 2010)\nAge: 200 Myr.",
+      "Visual Description": "25\" (11/8/26 - OzSky): at 244x; faint, round, 25\" diameter. Situated 50\" NE of a mag 12.5 star. S-L 70 lies 3' N."
+    }
+  ]
 }

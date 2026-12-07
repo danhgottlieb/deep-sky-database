@@ -1,5 +1,13 @@
 [
   {
+    "num": 42,
+    "year": 2027,
+    "month": "Jan",
+    "title": "Exploring the First Index Catalogue",
+    "magazine": "Sky & Telescope",
+    "url": null
+  },
+  {
     "num": 41,
     "year": 2026,
     "month": "Sep",

@@ -1,4 +1,5 @@
 [
+  {"num": 47, "year": 2027, "month": "Jan", "title": "Exploring the First Index Catalogue", "magazine": "Sky & Telescope", "url": null},
   {"num": 46, "year": 2026, "month": "Sep", "title": "A Bevy of Swan Planetaries", "magazine": "Sky & Telescope", "url": null},
   {"num": 45, "year": 2026, "month": "May", "title": "Seeing Double \u2013 Close Galactic Pairs", "magazine": "Sky & Telescope", "url": "https://skyandtelescope.org/sky-and-telescope-magazine/seeing-double-finder-charts/", "urlNote": "Finder charts"},
   {"num": 44, "year": 2025, "month": "Sep", "title": "A Deep Dive with the Dolphin", "magazine": "Sky & Telescope", "feature": true, "url": null},

@@ -239,8 +239,8 @@
       "filterLabel": "Night Vision",
       "detailLabel": "Night Vision",
       "badgeClass": "badge-night-vision",
-      "statedCount": 358,
-      "sourceCount": 358,
+      "statedCount": 362,
+      "sourceCount": 362,
       "objectNames": [
         "Sh 2-170",
         "Ced 214",
@@ -599,7 +599,11 @@
         "Simeis 10",
         "Simeis 305",
         "Courtès 107",
-        "Sh 2-198"
+        "Sh 2-198",
+        "EGB 1",
+        "Simeis 1",
+        "Simeis 2",
+        "LBN 646"
       ],
       "unmatchedDesignations": []
     }

@@ -38,9 +38,9 @@ EXPECTED_CATALOGS = {
         "detailLabel": "Night Vision",
         "badgeClass": "badge-night-vision",
         "badgeColor": "#4ade80",
-        "statedCount": 358,
-        "sourceCount": 358,
-        "orderedSourceSha256": "ce2f39fffbc1666c873b313d8774c7cb1fa593c608932d933eee41283f301cc7",
+        "statedCount": 362,
+        "sourceCount": 362,
+        "orderedSourceSha256": "bd49aefcec3890f7aac3676f9a4dce10cc7c001b1e7f134b0fcb7525d1a019f6",
     },
 }
 
